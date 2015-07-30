@@ -38,6 +38,6 @@
 
 110r - 1 pending lexmapping, 1 pending byzortho
 
-110v -
+110v - 5 pending lexmapping, 5 pending byzortho
 
 111r -
