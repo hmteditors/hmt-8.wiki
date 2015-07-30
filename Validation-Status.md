@@ -16,19 +16,19 @@
 
 104v - 4 pending lexmapping
 
-105r - 1 pending lexmapping, 1 pending byzortho
+105r - 1 pending lexmapping
 
 105v - 100%
 
 106r - 2 pending lexmapping
 
-106v -
+106v - 1 pending lexmapping
 
-107r - 
+107r - 2 pending lexmapping
 
-107v - 
+107v - 2 pending lexmapping
 
-108r -
+108r - 100%
 
 108v - 
 
