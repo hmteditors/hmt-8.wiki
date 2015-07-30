@@ -4,7 +4,7 @@
 
 101v - 100%
 
-102r - 2 pending lexmapping
+102r - 100%
 
 102v - 1 pending lexmapping
 
