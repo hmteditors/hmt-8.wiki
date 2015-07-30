@@ -32,7 +32,7 @@
 
 108v - 100%
 
-109r -
+109r - 1 pending lexmapping, 10 pending byzortho
 
 109v -
 
