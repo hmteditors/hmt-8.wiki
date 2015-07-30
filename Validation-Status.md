@@ -34,10 +34,12 @@
 
 109r - 1 pending lexmapping, 10 pending byzortho
 
-109v -
+109v - 11 pending byzortho
 
 110r - 1 pending lexmapping, 1 pending byzortho
 
 110v - 5 pending lexmapping, 5 pending byzortho
 
-111r -
+111r - 8 pending byzortho
+
+111v - 6 pending byzortho
