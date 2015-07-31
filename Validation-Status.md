@@ -28,7 +28,7 @@
 
 107r - 2 pending lexmapping
 
-107v - 1 pending lexmapping, 1 pending byzortho
+107v - 1 pending lexmapping
 
 108r - 100%
 
