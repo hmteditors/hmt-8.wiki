@@ -54,13 +54,13 @@
 
 99r - 1 pending lexmapping
 
-99v - 4 pending lexmapping, 3 pending byzortho
+99v - 4 pending lexmapping
 
-100r - 5 pending byzortho
+100r - 100% unsubmitted
 
-100v - 1 pending lexmapping, 1 pending byzortho
+100v - 1 pending lexmapping
 
-101r -
+101r - 2 pending lexmapping
 
 101v -
 
