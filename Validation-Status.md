@@ -48,11 +48,11 @@
 
 # Ups 1.1 #
 
-98r -
+98r - 1 pending lexmapping
 
-98v -
+98v - 2 pending lexmapping
 
-99r -
+99r - 1 pending lexmapping
 
 99v -
 
