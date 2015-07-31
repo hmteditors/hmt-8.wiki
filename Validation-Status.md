@@ -58,7 +58,7 @@
 
 100r - 5 pending byzortho
 
-100v -
+100v - 1 pending lexmapping, 1 pending byzortho
 
 101r -
 
