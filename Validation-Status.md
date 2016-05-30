@@ -68,7 +68,7 @@
 
 102v - 3 lex mapping issues
 
-103r -
+103r - 1 byz ortho, 1 lex mapping?
 
 103v -
 
