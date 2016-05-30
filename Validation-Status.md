@@ -74,7 +74,7 @@
 
 104r - 1 lex mapping (contract verb)
 
-104v -
+104v - 3 lex mapping (contract verbs)
 
 105r -
 
