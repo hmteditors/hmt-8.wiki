@@ -72,7 +72,7 @@
 
 103v - 1 byz ortho, 1 new word?
 
-104r -
+104r - 1 lex mapping (contract verb)
 
 104v -
 
