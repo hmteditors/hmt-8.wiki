@@ -70,7 +70,7 @@
 
 103r - 1 byz ortho, 1 lex mapping?
 
-103v -
+103v - 1 byz ortho, 1 new word?
 
 104r -
 
