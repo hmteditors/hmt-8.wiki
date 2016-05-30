@@ -64,7 +64,7 @@
 
 101v - 3 pending lexmapping
 
-102r -
+102r - 2 byz ortho, 2 lex mapping, 1 new word?
 
 102v -
 
