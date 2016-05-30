@@ -66,7 +66,7 @@
 
 102r - 2 byz ortho, 2 lex mapping, 1 new word?
 
-102v -
+102v - 3 lex mapping issues
 
 103r -
 
