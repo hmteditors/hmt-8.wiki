@@ -76,7 +76,7 @@
 
 104v - 3 lex mapping (contract verbs)
 
-105r -
+105r - 3 byz orthos, 5 lex mapping (contract verbs/vocab forms)
 
 105v - 
 
